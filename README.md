@@ -8,6 +8,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-@VT_YC-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/VT_YC)
 [![GitHub](https://img.shields.io/badge/GitHub-eiad451-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eiad451)
 [![Location](https://img.shields.io/badge/Cairo-Egypt%20🇪🇬-red?style=for-the-badge)](https://github.com/eiad451)
+[![Website](https://img.shields.io/badge/Site-silent--ink.pages.dev-0B7285?style=for-the-badge&logo=googlechrome&logoColor=white)](https://silent-ink.pages.dev)
 
 </div>
 
